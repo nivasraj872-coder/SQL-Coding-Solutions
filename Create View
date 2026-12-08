@@ -1,0 +1,7 @@
+
+CREATE VIEW IT_Employees AS
+SELECT emp_id, emp_name, salary
+FROM Employees
+WHERE department = 'IT';
+
+SELECT * FROM IT_Employees;
