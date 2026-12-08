@@ -1,0 +1,5 @@
+
+SELECT *
+FROM Employees
+WHERE salary > 30000
+ORDER BY salary DESC;
