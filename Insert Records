@@ -1,0 +1,7 @@
+
+INSERT INTO Employees VALUES
+(1, 'Nivas', 'IT', 35000),
+(2, 'Arun', 'HR', 30000),
+(3, 'Priya', 'IT', 45000),
+(4, 'Kumar', 'Sales', 28000),
+(5, 'Divya', 'HR', 40000);
